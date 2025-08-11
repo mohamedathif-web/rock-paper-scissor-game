@@ -1,0 +1,62 @@
+.names {
+  display: flex;
+  column-gap: 400px;
+  justify-content: center;
+  font-family: "Nosifer", sans-serif;
+}
+.playercomputer {
+  display: flex;
+  flex-direction: column;
+  row-gap: 50px;
+  width: 200px;
+  transform: translateY(-20px);
+}
+.player {
+  margin-top: 30px;
+  margin-left: 410px;
+}
+.computer {
+  margin-left: 960px;
+  transform: translateY(-381.5px);
+}
+.choice {
+  margin-left: 378px;
+  transform: translateY(-360px);
+  font-family: "DM Serif Text", serif;
+}
+.result {
+  transform: translateY(-380px);
+  text-align: center;
+  font-family: "Nosifer", sans-serif;
+}
+.computerschoice {
+  margin-left: 525px;
+  transform: translateY(-42px);
+}
+#playerwinorlose {
+  margin-left: 429px;
+  transform: translateY(-488px);
+  font-family: "DM Serif Text", serif;
+  font-size: 25px;
+}
+#computerwinorlose {
+  margin-left: 977px;
+  transform: translateY(-545px);
+  font-family: "DM Serif Text", serif;
+  font-size: 25px;
+}
+.game {
+  padding: 30px 0px 30px 0px;
+  width: 100px;
+  font-family: "Fontdiner Swanky", serif;
+  font-size: 18px;
+  border: none;
+  border-radius: 40px 20px 40px 20px;
+  background-color: #ff3562;
+}
+.game:hover {
+  background-color: #e77c93;
+}
+.playerschoice {
+  transform: translateX(-5px);
+}
